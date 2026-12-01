@@ -1,6 +1,6 @@
-# Northwind Support Agent
+# Support Agent
 
-A customer support agent for a fictional outdoor-gear retailer. It answers policy questions with
+A customer support agent for Northwind, a fictional outdoor-gear retailer. It answers policy questions with
 citations, looks up a customer's orders, and issues refunds through a policy engine the model cannot
 override. Refunds over $200 wait for a person to approve them, and when the sources are missing or
 disagree, the agent says it doesn't know or hands the conversation to a person. An eval harness measures all of this.
